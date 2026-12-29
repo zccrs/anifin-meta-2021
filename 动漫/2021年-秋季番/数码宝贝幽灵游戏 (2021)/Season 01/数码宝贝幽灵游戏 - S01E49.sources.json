@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "479cdef30d5b",
+  "title": "数码宝贝幽灵游戏",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-秋季番/数码宝贝幽灵游戏 (2021)",
+  "season": 1,
+  "episode": 49,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【数码宝贝幽灵游戏 第49集】万圣节！魔女国度…",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1jd4y1c7NB",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "不得已而已",
+        "play": 28982,
+        "duration_ms": 175000
+      },
+      "episode": 49,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 49,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1jd4y1c7NB",
+        "title": "【数码宝贝幽灵游戏 第49集】万圣节！魔女国度…",
+        "long_title": "",
+        "duration_ms": 175000,
+        "author": "不得已而已",
+        "play": 28982
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

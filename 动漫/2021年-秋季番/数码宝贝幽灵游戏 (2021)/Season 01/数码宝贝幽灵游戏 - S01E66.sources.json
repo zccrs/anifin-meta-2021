@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "479cdef30d5b",
+  "title": "数码宝贝幽灵游戏",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-秋季番/数码宝贝幽灵游戏 (2021)",
+  "season": 1,
+  "episode": 66,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【3月】数码宝贝 幽灵游戏 第66集 : 数码器的力量，卡诺维斯兽、轩辕十四兽被分离",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1eM411H7ET",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "动漫播报员",
+        "play": 6916,
+        "duration_ms": 222000
+      },
+      "episode": 66,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 66,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1eM411H7ET",
+        "title": "【3月】数码宝贝 幽灵游戏 第66集 : 数码器的力量，卡诺维斯兽、轩辕十四兽被分离",
+        "long_title": "",
+        "duration_ms": 222000,
+        "author": "动漫播报员",
+        "play": 6916
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

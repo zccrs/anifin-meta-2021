@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "3cc185d8976d",
+  "title": "还击45秒",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-冬季番/还击45秒 (2021)",
+  "season": 1,
+  "episode": 9,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "还击45秒 第9话 争夺解救权",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2021-03-25",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep395906",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1318000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 395906,
+        "cid": 314685087,
+        "bvid": "BV1jK4y1S7q7",
+        "season_id": 38372,
+        "title": "9",
+        "long_title": "争夺解救权",
+        "duration_ms": 1318000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

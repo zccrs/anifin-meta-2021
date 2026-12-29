@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "c00f216362a4",
+  "title": "我叫MT：归来",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-秋季番/我叫MT：归来 (2021)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "我叫MT：归来 第4话 让我们一起走向远方",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2021-11-10",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep427131",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1329000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 427131,
+        "cid": 439399423,
+        "bvid": "BV1Cg411K7qC",
+        "season_id": 39489,
+        "title": "4",
+        "long_title": "让我们一起走向远方",
+        "duration_ms": 1329000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

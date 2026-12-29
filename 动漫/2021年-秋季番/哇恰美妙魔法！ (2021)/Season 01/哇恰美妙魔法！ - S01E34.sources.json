@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "43773edf9cfa",
+  "title": "哇恰美妙魔法！",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-秋季番/哇恰美妙魔法！ (2021)",
+  "season": 1,
+  "episode": 34,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【N站弹幕】ワッチャプリマジ！ 第34話「私だけのビビッドスター」",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1vB4y1S7g1",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "永不迷失の心",
+        "play": 1766,
+        "duration_ms": 296000
+      },
+      "episode": 34,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 34,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1vB4y1S7g1",
+        "title": "【N站弹幕】ワッチャプリマジ！ 第34話「私だけのビビッドスター」",
+        "long_title": "",
+        "duration_ms": 296000,
+        "author": "永不迷失の心",
+        "play": 1766
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

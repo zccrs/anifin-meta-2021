@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "87cc053bebd1",
+  "title": "美影大乐园",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-夏季番/美影大乐园 (2021)",
+  "season": 1,
+  "episode": 9,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "美影大乐园 第9话 电子沉迷",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2021-07-29",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep408047",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 226000
+      },
+      "episode": 9,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 9,
+        "ep_id": 408047,
+        "cid": 377568166,
+        "bvid": "BV1th411z7F4",
+        "season_id": 38912,
+        "title": "9",
+        "long_title": "电子沉迷",
+        "duration_ms": 226000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

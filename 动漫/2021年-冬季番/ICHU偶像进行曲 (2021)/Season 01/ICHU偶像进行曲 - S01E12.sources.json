@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "78cc23ccf115",
+  "title": "ICHU偶像进行曲",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-冬季番/ICHU偶像进行曲 (2021)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "ICHU偶像进行曲 第12集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1Z5411w7tb",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "星雨溯",
+        "play": 953,
+        "duration_ms": 132000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1Z5411w7tb",
+        "title": "ICHU偶像进行曲 第12集",
+        "long_title": "",
+        "duration_ms": 132000,
+        "author": "星雨溯",
+        "play": 953
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

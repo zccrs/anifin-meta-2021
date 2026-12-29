@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "7000ad92695d",
+  "title": "红荒",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-夏季番/红荒 (2021)",
+  "season": 1,
+  "episode": 12,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "红荒 第12话 你是我的人",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2021-11-02",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep423879",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1170000
+      },
+      "episode": 12,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 12,
+        "ep_id": 423879,
+        "cid": 435130946,
+        "bvid": "BV1fu411o7Do",
+        "season_id": 28748,
+        "title": "12",
+        "long_title": "你是我的人",
+        "duration_ms": 1170000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

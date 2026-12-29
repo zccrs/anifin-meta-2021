@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "26cb112a77b7",
+  "title": "梦幻书院之科学小记者",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-春季番/梦幻书院之科学小记者 (2021)",
+  "season": 1,
+  "episode": 8,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "梦幻书院之科学小记者 第8话 真的是法术？",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2021-05-31",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep402389",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 152000
+      },
+      "episode": 8,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 8,
+        "ep_id": 402389,
+        "cid": 345223735,
+        "bvid": "BV1b54y1V7WX",
+        "season_id": 38361,
+        "title": "8",
+        "long_title": "真的是法术？",
+        "duration_ms": 152000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

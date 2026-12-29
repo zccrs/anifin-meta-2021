@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "94255b40c85d",
+  "title": "三三的生活果然有问题",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-夏季番/三三的生活果然有问题 (2021)",
+  "season": 1,
+  "episode": 10,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "三三的生活果然有问题 第10话 我梦见了一只鲸鱼",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2021-09-30",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep414451",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 426000
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 414451,
+        "cid": 416434305,
+        "bvid": "BV1PQ4y1X7yJ",
+        "season_id": 38929,
+        "title": "10",
+        "long_title": "我梦见了一只鲸鱼",
+        "duration_ms": 426000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

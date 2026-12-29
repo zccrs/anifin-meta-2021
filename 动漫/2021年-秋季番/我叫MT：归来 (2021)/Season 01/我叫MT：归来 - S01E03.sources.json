@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "c00f216362a4",
+  "title": "我叫MT：归来",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-秋季番/我叫MT：归来 (2021)",
+  "season": 1,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "我叫MT：归来 第3话 燃烧吧 征程开始的地方",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2021-11-03",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep427130",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1267000
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 427130,
+        "cid": 435183174,
+        "bvid": "BV1Mb4y187Ak",
+        "season_id": 39489,
+        "title": "3",
+        "long_title": "燃烧吧 征程开始的地方",
+        "duration_ms": 1267000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

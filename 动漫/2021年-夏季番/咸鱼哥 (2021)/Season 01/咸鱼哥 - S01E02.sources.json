@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "f642cbeaebe6",
+  "title": "咸鱼哥",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-夏季番/咸鱼哥 (2021)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "咸鱼哥 第2话 有话好好说",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2021-07-29",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep409862",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 910000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 409862,
+        "cid": 487910305,
+        "bvid": "BV1mL411J7Bk",
+        "season_id": 35226,
+        "title": "2",
+        "long_title": "有话好好说",
+        "duration_ms": 910000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "0a79270a7031",
+  "title": "花果山传",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-冬季番/花果山传 (2021)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "花果山传 第1话 始",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2021-03-27",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep396007",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 423000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 396007,
+        "cid": 315492096,
+        "bvid": "BV17V411e7Va",
+        "season_id": 38435,
+        "title": "1",
+        "long_title": "始",
+        "duration_ms": 423000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

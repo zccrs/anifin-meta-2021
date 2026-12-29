@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "31d253531cd1",
+  "title": "极主夫道 Part 2",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-秋季番/极主夫道 Part 2 (2021)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "极主夫道第二季.E01",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1XaYieYEpz",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "久远兔厨",
+        "play": 50441,
+        "duration_ms": 1234000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1XaYieYEpz",
+        "title": "极主夫道第二季.E01",
+        "long_title": "",
+        "duration_ms": 1234000,
+        "author": "久远兔厨",
+        "play": 50441
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

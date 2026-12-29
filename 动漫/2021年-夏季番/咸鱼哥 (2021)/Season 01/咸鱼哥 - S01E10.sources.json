@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "f642cbeaebe6",
+  "title": "咸鱼哥",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-夏季番/咸鱼哥 (2021)",
+  "season": 1,
+  "episode": 10,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "咸鱼哥 第10话 人生赢家 不过如此",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2021-09-23",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep416214",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1148000
+      },
+      "episode": 10,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 10,
+        "ep_id": 416214,
+        "cid": 487900343,
+        "bvid": "BV1cq4y1o7Tw",
+        "season_id": 35226,
+        "title": "10",
+        "long_title": "人生赢家 不过如此",
+        "duration_ms": 1148000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

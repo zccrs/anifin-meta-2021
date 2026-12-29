@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "fb7f7bc1baba",
+  "title": "装甲娘战机",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-冬季番/装甲娘战机 (2021)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "《装甲娘战机》第4话-凉凉乃酱史上最高甜又高萌的时刻！唯酱：我贼TM受不了被挠身体和挠脚丫的说(ﾉ｀⊿´)ﾉ",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1Bf421d7da",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "のスーパーねのアヤノ",
+        "play": 2815,
+        "duration_ms": 179000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1Bf421d7da",
+        "title": "《装甲娘战机》第4话-凉凉乃酱史上最高甜又高萌的时刻！唯酱：我贼TM受不了被挠身体和挠脚丫的说(ﾉ｀⊿´)ﾉ",
+        "long_title": "",
+        "duration_ms": 179000,
+        "author": "のスーパーねのアヤノ",
+        "play": 2815
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

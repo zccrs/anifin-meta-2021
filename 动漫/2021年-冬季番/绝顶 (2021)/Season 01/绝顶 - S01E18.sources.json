@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "433ad43f3cfa",
+  "title": "绝顶",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-冬季番/绝顶 (2021)",
+  "season": 1,
+  "episode": 18,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "绝顶 第18话 有备而来",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2022-08-27",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep673083",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 310000
+      },
+      "episode": 18,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 18,
+        "ep_id": 673083,
+        "cid": 813212285,
+        "bvid": "BV1MU4y167no",
+        "season_id": 42710,
+        "title": "18",
+        "long_title": "有备而来",
+        "duration_ms": 310000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

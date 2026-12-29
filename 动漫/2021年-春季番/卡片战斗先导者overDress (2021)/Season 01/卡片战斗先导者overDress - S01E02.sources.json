@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "e961805a757e",
+  "title": "卡片战斗先导者overDress",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-春季番/卡片战斗先导者overDress (2021)",
+  "season": 1,
+  "episode": 2,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【我咋在看这个啊】卡片战斗先导者OVERDRESS 1-2",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1L2ZLBJECN",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "用户611030",
+        "play": 1179,
+        "duration_ms": 2795000
+      },
+      "episode": 2,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 2,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1L2ZLBJECN",
+        "title": "【我咋在看这个啊】卡片战斗先导者OVERDRESS 1-2",
+        "long_title": "",
+        "duration_ms": 2795000,
+        "author": "用户611030",
+        "play": 1179
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

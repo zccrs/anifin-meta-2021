@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "135977b024c5",
+  "title": "视觉监狱",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-秋季番/视觉监狱 (2021)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "ヴィジュアルプリズン Blu-ray＆DVD 1",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1Ru411R7NS",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "璃砂",
+        "play": 36711,
+        "duration_ms": 966000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1Ru411R7NS",
+        "title": "ヴィジュアルプリズン Blu-ray＆DVD 1",
+        "long_title": "",
+        "duration_ms": 966000,
+        "author": "璃砂",
+        "play": 36711
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

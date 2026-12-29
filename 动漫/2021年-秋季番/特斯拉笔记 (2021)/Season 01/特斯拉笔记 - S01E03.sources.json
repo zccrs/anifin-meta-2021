@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "c36c0832b8ab",
+  "title": "特斯拉笔记",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-秋季番/特斯拉笔记 (2021)",
+  "season": 1,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "特斯拉笔记P3-3",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV19v4YeGE2i",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "社长坐牢中",
+        "play": 181,
+        "duration_ms": 583000
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV19v4YeGE2i",
+        "title": "特斯拉笔记P3-3",
+        "long_title": "",
+        "duration_ms": 583000,
+        "author": "社长坐牢中",
+        "play": 181
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

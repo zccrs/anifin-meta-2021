@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "d1922c60aa89",
+  "title": "缺失的8",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-秋季番/The missing 8 (2021)",
+  "season": 1,
+  "episode": 8,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "8",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1tZCXzxELQ",
+      "score": 0,
+      "quality": {
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "女孩放开那禽兽1",
+        "play": 2096,
+        "duration_ms": 320000
+      },
+      "episode": 8,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 8,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1tZCXzxELQ",
+        "title": "8",
+        "long_title": "",
+        "duration_ms": 320000,
+        "author": "女孩放开那禽兽1",
+        "play": 2096
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

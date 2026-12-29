@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "615867196afd",
+  "title": "九九八十一",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-夏季番/九九八十一 (2021)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "九九八十一 第4话 天风无拘",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2021-08-14",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep415241",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 829000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 415241,
+        "cid": 388384094,
+        "bvid": "BV16v411P7qJ",
+        "season_id": 28753,
+        "title": "4",
+        "long_title": "天风无拘",
+        "duration_ms": 829000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "87cc053bebd1",
+  "title": "美影大乐园",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-夏季番/美影大乐园 (2021)",
+  "season": 1,
+  "episode": 28,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "美影大乐园 第28话 幸运彩票",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2021-10-04",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep408066",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 210000
+      },
+      "episode": 28,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 28,
+        "ep_id": 408066,
+        "cid": 421209887,
+        "bvid": "BV1df4y1w7QZ",
+        "season_id": 38912,
+        "title": "28",
+        "long_title": "幸运彩票",
+        "duration_ms": 210000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

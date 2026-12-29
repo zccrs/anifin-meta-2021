@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "9c776fd5ecfd",
+  "title": "残次品·放逐星空",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-夏季番/残次品·放逐星空 (2021)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "残次品·放逐星空 第4话 造神还是见鬼",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2021-08-13",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep414901",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1198000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 414901,
+        "cid": 387889572,
+        "bvid": "BV19P4y1W7NN",
+        "season_id": 26265,
+        "title": "4",
+        "long_title": "造神还是见鬼",
+        "duration_ms": 1198000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

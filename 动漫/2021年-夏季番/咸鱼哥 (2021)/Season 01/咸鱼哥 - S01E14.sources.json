@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "f642cbeaebe6",
+  "title": "咸鱼哥",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-夏季番/咸鱼哥 (2021)",
+  "season": 1,
+  "episode": 14,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "咸鱼哥 第14话 过期的愿望（上）",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2021-10-21",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep423568",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1157000
+      },
+      "episode": 14,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 14,
+        "ep_id": 423568,
+        "cid": 487905085,
+        "bvid": "BV1Bq4y157Y5",
+        "season_id": 35226,
+        "title": "14",
+        "long_title": "过期的愿望（上）",
+        "duration_ms": 1157000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "0c4254821bd9",
+  "title": "海贼王女",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-秋季番/海贼王女 (2021)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【2021番剧】海贼王女第一季第4集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1AQ4y127sa",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "吉祥平安幸福永存",
+        "play": 44888,
+        "duration_ms": 1422000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1AQ4y127sa",
+        "title": "【2021番剧】海贼王女第一季第4集",
+        "long_title": "",
+        "duration_ms": 1422000,
+        "author": "吉祥平安幸福永存",
+        "play": 44888
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

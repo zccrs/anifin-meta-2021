@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "work_id": "5709afae987b",
+  "title": "剃须。然后捡到女高中生。",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-春季番/剃须。然后捡到女高中生。 (2021)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【现场反应】阿里郎看《剃须。然后捡到女高中生》第1集",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1964y1U7Bz",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "阿里郎的孩子的叔叔的大妈的奶妈",
+        "play": 33700,
+        "duration_ms": 1555000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1964y1U7Bz",
+        "title": "【现场反应】阿里郎看《剃须。然后捡到女高中生》第1集",
+        "long_title": "",
+        "duration_ms": 1555000,
+        "author": "阿里郎的孩子的叔叔的大妈的奶妈",
+        "play": 33700
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "7000ad92695d",
+  "title": "红荒",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-夏季番/红荒 (2021)",
+  "season": 1,
+  "episode": 7,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "红荒 第7话 当然要打，打到你怀疑人生为止",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2021-09-28",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep423874",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1235000
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 423874,
+        "cid": 415937122,
+        "bvid": "BV1pR4y1p7nU",
+        "season_id": 28748,
+        "title": "7",
+        "long_title": "当然要打，打到你怀疑人生为止",
+        "duration_ms": 1235000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

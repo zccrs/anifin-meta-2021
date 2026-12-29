@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "054b6dd72048",
+  "title": "文豪野犬 汪！",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-冬季番/文豪野犬 汪！ (2021)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "文豪野犬 汪！ 第4话 芥川的跑腿任务等",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2021-02-02",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep374371",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 701000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 374371,
+        "cid": 291476627,
+        "bvid": "BV1EX4y1N791",
+        "season_id": 36287,
+        "title": "4",
+        "long_title": "芥川的跑腿任务等",
+        "duration_ms": 701000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

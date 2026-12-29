@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "054b6dd72048",
+  "title": "文豪野犬 汪！",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-冬季番/文豪野犬 汪！ (2021)",
+  "season": 1,
+  "episode": 3,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "文豪野犬 汪！ 第3话 跑腿大作战等",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2021-01-26",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep374370",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 701000
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 374370,
+        "cid": 287898847,
+        "bvid": "BV1ch41117ry",
+        "season_id": 36287,
+        "title": "3",
+        "long_title": "跑腿大作战等",
+        "duration_ms": 701000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "922b04292e08",
+  "title": "不白吃话山海经",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-秋季番/不白吃话山海经 (2021)",
+  "season": 1,
+  "episode": 33,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "不白吃话山海经 第33话 白虎是瑞兽，白吃脸皮厚（上）",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2022-05-24",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep450753",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 209000
+      },
+      "episode": 33,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 33,
+        "ep_id": 450753,
+        "cid": 724778123,
+        "bvid": "BV1154y1Z7B3",
+        "season_id": 39457,
+        "title": "33",
+        "long_title": "白虎是瑞兽，白吃脸皮厚（上）",
+        "duration_ms": 209000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

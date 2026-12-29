@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "922b04292e08",
+  "title": "不白吃话山海经",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-秋季番/不白吃话山海经 (2021)",
+  "season": 1,
+  "episode": 13,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "不白吃话山海经 第13话 什么？！鸡爪也要做足疗？",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2022-01-04",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep426305",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 318000
+      },
+      "episode": 13,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 13,
+        "ep_id": 426305,
+        "cid": 470538263,
+        "bvid": "BV1La411r7Mg",
+        "season_id": 39457,
+        "title": "13",
+        "long_title": "什么？！鸡爪也要做足疗？",
+        "duration_ms": 318000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

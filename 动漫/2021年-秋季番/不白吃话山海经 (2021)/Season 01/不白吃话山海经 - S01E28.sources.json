@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "922b04292e08",
+  "title": "不白吃话山海经",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-秋季番/不白吃话山海经 (2021)",
+  "season": 1,
+  "episode": 28,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "不白吃话山海经 第28话 萌兽变猛兽，天狗要吃肉",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2022-04-19",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep450748",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 293000
+      },
+      "episode": 28,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 28,
+        "ep_id": 450748,
+        "cid": 575580517,
+        "bvid": "BV1NY411j7Ch",
+        "season_id": 39457,
+        "title": "28",
+        "long_title": "萌兽变猛兽，天狗要吃肉",
+        "duration_ms": 293000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

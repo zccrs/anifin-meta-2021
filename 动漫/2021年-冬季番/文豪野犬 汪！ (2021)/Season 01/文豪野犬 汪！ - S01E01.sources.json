@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "work_id": "054b6dd72048",
+  "title": "文豪野犬 汪！",
+  "year": "2021",
+  "tmdb": "",
+  "path": "动漫/2021年-冬季番/文豪野犬 汪！ (2021)",
+  "season": 1,
+  "episode": 1,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "文豪野犬 汪！ 第1话 文豪野犬等",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2021-01-12",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep374368",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 701000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 374368,
+        "cid": 281396911,
+        "bvid": "BV15h411y7vJ",
+        "season_id": 36287,
+        "title": "1",
+        "long_title": "文豪野犬等",
+        "duration_ms": 701000
+      }
+    }
+  ],
+  "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+  "provenance": {
+    "source": "public-rss",
+    "sites": [
+      "bilibili"
+    ],
+    "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
+    "notice": "NOTICE.md"
+  }
+}

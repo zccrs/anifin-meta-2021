@@ -1,6 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv>
   <title>影宅</title>
+  <season_label>第一季</season_label>
+  <season_number>1</season_number>
+  <series_title>影宅</series_title>
+  <series_id>tmdb:111576</series_id>
   <originaltitle>シャドーハウス</originaltitle>
   <year>2021</year>
   <plot>这是一座拥有秘密的宅邸——

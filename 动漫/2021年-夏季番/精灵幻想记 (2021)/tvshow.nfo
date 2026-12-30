@@ -1,6 +1,10 @@
 <?xml version='1.0' encoding='utf-8'?>
 <tv>
   <title>精灵幻想记</title>
+  <season_label>第一季</season_label>
+  <season_number>1</season_number>
+  <series_title>精灵幻想记</series_title>
+  <series_id>tmdb:113808</series_id>
   <originaltitle>精霊幻想記</originaltitle>
   <year>2021</year>
   <plot>前世与现世交错——拥有两份记忆的少年面对命运！

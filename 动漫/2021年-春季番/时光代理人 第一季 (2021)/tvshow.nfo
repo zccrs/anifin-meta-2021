@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <title>时光代理人 第一季</title>
+  <originaltitle>时光代理人</originaltitle>
+  <year>2021</year>
+  <plot>程小时和陆光经营着一家照相馆，通过进入照片完成委托。</plot>
+  <rating>8.2</rating>
+  <tmdbid>123542</tmdbid>
+  <bangumiid>320224</bangumiid>
+  <series_title>时光代理人</series_title>
+  <series_id>tmdb:123542</series_id>
+  <season_number>1</season_number>
+  <season_label>第一季</season_label>
+  <uniqueid type="tmdb" default="true">123542</uniqueid>
+</tv>
